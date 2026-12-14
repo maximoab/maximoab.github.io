@@ -223,7 +223,9 @@ ul, ol { list-style: none; }
 .invites-list { counter-reset: inv; align-self: end; border-top: 1px solid rgba(37,56,45,.18); }
 .invites-list li { counter-increment: inv; display: grid; grid-template-columns: 44px 1fr; padding: 18px 0; border-bottom: 1px solid rgba(37,56,45,.18); font-size: 17px; }
 .invites-list li::before { content: '0' counter(inv); font-family: var(--mono); font-size: 13px; color: var(--ink); padding-top: 4px; }
-.invites-demo { display: inline-block; margin-top: 22px; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
+.invites-trial { margin-top: 14px; font-size: 15px; color: var(--mute); }
+.invites-links { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 22px; }
+.invites-demo { display: inline-block; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
 .invites-demo[hidden] { display: none; }
 @media (max-width: 900px) { .invites { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .invites-ctas .btn { flex: 1 1 100%; } }

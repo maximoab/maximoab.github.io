@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=32">
+  <link rel="stylesheet" href="./styles.css?v=33">
 </head>
 
 <body id="top">
@@ -120,7 +120,7 @@
         <p data-i18n="sv5p">Para tiendas online: campañas por mail que hacen volver a tus clientes</p>
         <span class="svc-arr" aria-hidden="true">→</span>
       </a>
-      <a class="svc js-pick" href="#contacto" data-pick="invite">
+      <a class="svc" href="#invitaciones">
         <sup class="svc-n">04</sup>
         <h3 data-i18n="sv3t">Invitaciones digitales</h3>
         <p data-i18n="sv3p">Casamientos, quinces y cumpleaños, con confirmación online</p>
@@ -191,18 +191,22 @@
       <div>
         <span class="mono" data-i18n="invLabel">(03) Invitaciones digitales</span>
         <h2 class="h2" data-i18n="invTitle">¿Te llegó una invitación hecha por mí? <em>Hacé la tuya.</em></h2>
-        <p class="invites-lead" data-i18n="invLead">Una invitación web para tu casamiento, quince o cumple, lista para mandar por WhatsApp.</p>
+        <p class="invites-lead" data-i18n="invLead">Una invitación web para tu casamiento, con un link para cada familia. Se manda por WhatsApp y las respuestas llegan solas.</p>
         <p class="invites-brand" data-i18n="invBrand">Las hago con mi propia marca: <strong>Linda Invitaciones.</strong></p>
         <div class="invites-ctas">
-          <a href="#" class="btn btn--solid js-wpp" data-wpp="invite" target="_blank" rel="noopener"><span data-i18n="invCta">Quiero mi invitación</span> <span class="arr">→</span></a>
+          <a href="https://lindainvitaciones.com.ar/" class="btn btn--solid" id="invite-linda" target="_blank" rel="noopener"><span data-i18n="invCta">Conocé Linda Invitaciones</span> <span class="arr">↗</span></a>
         </div>
-        <a href="#" class="invites-demo" id="invite-demo" hidden target="_blank" rel="noopener" data-i18n="invDemo">Ver una invitación de ejemplo ↗</a>
+        <p class="invites-trial" data-i18n="invTrial">Prueba gratis 48 horas.</p>
+        <div class="invites-links">
+          <a href="#" class="invites-demo" id="invite-demo" hidden target="_blank" rel="noopener" data-i18n="invDemo">Ver una invitación de ejemplo ↗</a>
+          <a href="#" class="invites-demo js-wpp" data-wpp="invite" target="_blank" rel="noopener" data-i18n="invWpp">¿Es para un quince o un cumple? Escribime</a>
+        </div>
       </div>
       <ol class="invites-list">
-        <li data-i18n="inv1">Confirmación de asistencia online, sin perseguir a nadie por chat</li>
-        <li data-i18n="inv2">Panel para ver quién viene, con acompañantes y menús especiales</li>
-        <li data-i18n="inv3">Mapa, cronograma, código de vestimenta, regalos y fotos</li>
-        <li data-i18n="inv4">Se ve perfecta en el celular y se comparte con un link</li>
+        <li data-i18n="inv1">Un link para cada familia, con su nombre</li>
+        <li data-i18n="inv2">Confirman por persona: quién va, quién no y quién necesita menú especial</li>
+        <li data-i18n="inv3">Un panel para ver en tiempo real quién viene y quién ya pagó la tarjeta</li>
+        <li data-i18n="inv4">Si cambian algo, se actualiza en todos los links ya enviados</li>
       </ol>
     </div>
   </section>
@@ -422,7 +426,7 @@
 var CONFIG = {
   whatsapp: '64272688823',   // número con código de país, sin + ni espacios
   web3formsKey: '',          // clave de web3forms.com; vacía = el formulario abre WhatsApp
-  inviteDemoUrl: 'https://lindainvitaciones.com.ar/demo-campestre',  // invitación de ejemplo; vacío = no se muestra
+  inviteDemoUrl: 'https://lindainvitaciones.com.ar/demo-campestre/',  // invitación de ejemplo; vacío = no se muestra
   gaId: 'G-X6X88Y5RE8'       // ID de Google Analytics 4 (G-XXXXXXXXXX); vacío = no se mide
 };
 
@@ -460,13 +464,13 @@ var EN = {
   sticker: "LET'S TALK ✳︎ LET'S TALK ✳︎ LET'S TALK ✳︎ ", band: "Let's talk ✳︎ Message me on WhatsApp ✳︎", oNews: 'A newsletter for my store',
   invLabel: '(03) Digital invitations',
   invTitle: 'Got an invitation I made? <em>Get your own.</em>',
-  invLead: 'A web invitation for your wedding or celebration, ready to share on WhatsApp.',
+  invLead: 'A web invitation for your wedding, with its own link for each family. Share it on WhatsApp and the replies come in on their own.',
   invBrand: 'I make them under my own brand: <strong>Linda Invitaciones.</strong>',
-  invCta: 'I want my invitation', invCta2: 'Leave my details', invDemo: 'See a sample invitation ↗',
-  inv1: 'Online RSVP, no chasing guests over chat',
-  inv2: 'A dashboard to see who is coming, with plus-ones and special menus',
-  inv3: 'Map, schedule, dress code, gift registry and photos',
-  inv4: 'Looks great on any phone and shares with a single link',
+  invCta: 'Discover Linda Invitaciones', invTrial: 'Free 48-hour trial.', invWpp: 'Is it for a sweet fifteen or a birthday? Message me', invDemo: 'See a sample invitation ↗',
+  inv1: 'One link per family, with their name on it',
+  inv2: 'RSVP per guest: who is coming, who is not and who needs a special menu',
+  inv3: 'A live dashboard of who is coming and who has paid for their seat',
+  inv4: 'Change anything and every link already sent updates itself',
   s3Label: '(04) Work', s3Title: 'Some websites I designed and built.',
   pUtil: 'Wholesale store: retailer sign-up, members-only prices and WhatsApp orders.',
   pRevivete: 'Online store and blog for a matcha brand.',
@@ -696,6 +700,7 @@ var MSG = {
     });
   });
   document.getElementById('invite-demo').addEventListener('click', function () { track('ver_invitacion_demo'); });
+  document.getElementById('invite-linda').addEventListener('click', function () { track('ver_linda', { idioma: lang }); });
   document.querySelector('.invite-chip').addEventListener('click', function () { track('aviso_invitacion'); });
 
   /* ---- Proyectos: 3 a la vista y de a 2 más ---- */
